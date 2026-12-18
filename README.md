@@ -61,7 +61,7 @@ npm or yarn package manager
 Modern web browser
 Quick Start
 # Clone the repository
-git clone https://github.com/ishwariiic/AgriPredict.git
+git clone https://github.com/pratiksha254/AgriPredict.git
 cd AgriPredict
 
 # Install dependencies
